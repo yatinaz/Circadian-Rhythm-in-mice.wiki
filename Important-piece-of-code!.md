@@ -14,3 +14,8 @@ _Finding age of the mouse when performing session_
 `q = subject.Subject * acquisition.Session` Getting dob and session date in one query\
 `q_with_age = q.proj(age='DATEDIFF(session_start_time, subject_birth_date)')`\
 `q_with_age`
+
+### Finding total number of sessions and filtering the subjects based on it
+`num_session = (subject.Subject.aggr(acquisition.Session, 'subject_nickname', n='count(*)'))`\
+`num_session & 'n > "40"'`
+
