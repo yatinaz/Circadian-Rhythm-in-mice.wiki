@@ -43,5 +43,9 @@ restrict by a dictionary\
 `subject.Subject.proj('subject_birth_date', 'sex')`
 * To rename attributes\
 `subject.Subject.proj('sex', dob='subject_birth_date')`
-* 
+* Computing new fields based on existing attributes\
+`sessions_with_date = acquisition.Session.proj(session_date='DATE(session_start_time)')`
+* New fields with restriction
+`acquisition.Session.proj(session_time='TIME(session_start_time)') & 'session_time > "15:00:00"'`
+
 
