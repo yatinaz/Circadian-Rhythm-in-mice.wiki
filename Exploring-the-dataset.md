@@ -48,4 +48,9 @@ restrict by a dictionary\
 * New fields with restriction
 `acquisition.Session.proj(session_time='TIME(session_start_time)') & 'session_time > "15:00:00"'`
 
+### Aggregation `.aggr()` 
+Group one or more entries based on shared attributes, and perform computations within each grouping\
+`num_session = (subject.Subject.aggr(acquisition.Session, 'subject_nickname', n='count(*)'))`
+
+
 
