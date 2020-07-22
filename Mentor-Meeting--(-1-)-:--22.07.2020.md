@@ -3,8 +3,7 @@
 * Something bizarre about mouse circadian rhythm
 * Learning rate -abstract quantity
 * RL as a model which can be characterized by the learning rate
-* Cruder measure -*  performance at end-performance at start or 
-* moving window of trial chunks
+* Cruder measure - performance at end-performance at start or moving window of trial chunks
 * If the person handling was M/F 
 * Train a regression model
 * Cross-validation - training/test/validation set different regressors for different questions
