@@ -18,8 +18,7 @@
 * Detailed list what we want - with finer level of resolutions - delegating the tasks to the three of us
 * Time of day as the simplest question to answer and then expand - using interactions amongst these variables and furthur
 * Presenting the variability : model that looks at some composite measure of behaviour and predict what time of day is it? performance v/s time plot - correlation studies between time/day and performance
-* An oscillationg perfam
- - bin data into morning,afternoon and evening - train a model to predict if I am in bin 1,2 or 3 Orr more number of bins which will although increase resolution in day terms but decrease in performance terms
+* An oscillationg performance would not fit regression or classifications model,we can instead - bin data into morning,afternoon and evening - train a model to predict if I am in bin 1,2 or 3 Orr more number of bins which will although increase resolution in day terms but decrease in performance terms
 * Fit a gaussian probability
 * How much learning happen in a trial?
 * Basic measures require you to make assumptions - make a list of assumptions and keep a track of it and try changing it and see if the results change - a good hypothesis would not qualitatively vary with method of operation
